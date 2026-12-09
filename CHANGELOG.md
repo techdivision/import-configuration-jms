@@ -1,3 +1,9 @@
+# Version 18.3.1
+
+## Bugfixes
+
+### Fix syntax error in JMS @Type annotation
+
 # Version 18.3.0
 
 ## Bugfixes
@@ -22,7 +28,7 @@
 ### PHP 8.4 Compatibility
 
 * Add PHP 8.4 support
-* Fix 
+* Fix
 
 # Version 18.0.0
 
@@ -43,7 +49,7 @@
 ## Features
 
 * none
- 
+
 # Version 17.4.1
 
 ## Bugfixes
@@ -98,7 +104,7 @@
 # Version 17.3.0
 
 ## Bugfixes
-* Remove default definition from `CsvTrait` to set from configuration.json. 
+* Remove default definition from `CsvTrait` to set from configuration.json.
 * see techdivison/import/CHANGELOG.md for more information
 
 ## Features
@@ -258,7 +264,7 @@
 ## Features
 
 * Lower dependency for jms/serializer to ^0.16.0 for compatility with Magento 2.3.3
-* Add  custom implementations for SerializerBuilder and Serializer to provide forward compatibility
+* Add custom implementations for SerializerBuilder and Serializer to provide forward compatibility
 
 # Version 14.0.0
 
