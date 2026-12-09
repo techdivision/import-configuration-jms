@@ -526,7 +526,7 @@ class Configuration implements
      *
      * @var array
      * @SerializedName("api")
-     * @Type("array<string, string>>")
+     * @Type("array<string, string>")
      * @Accessor(setter="setApiData", getter="getApiData")
      */
     protected $apiData = array();
